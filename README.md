@@ -200,5 +200,5 @@ This project is licensed under the MIT License. Feel free to use and modify it.
 
 ## Author
 
-**Your Name**
+**Sakshyam Prabhat Adhikari**
 GitHub: [@sakshyamprabhatadhikari](https://github.com/sakshyamprabhatadhikari)
